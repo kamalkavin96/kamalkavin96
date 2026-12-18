@@ -30,7 +30,7 @@ I'm a Software Engineer with 4+ years of experience in Java and Python developme
 
 ---
 
-### ✅ Version Control & Repository Management
+### Version Control & Repository Management
 <img src="https://skillicons.dev/icons?i=git,github,gitlab,bitbucket" />
 
 ---
@@ -51,7 +51,7 @@ I'm a Software Engineer with 4+ years of experience in Java and Python developme
 ---
 
 ### Operating Systems
-<img src="https://skillicons.dev/icons?i=windows,linux" />
+<img src="https://skillicons.dev/icons?i=windows,linux, Mac" />
 
 ---
 
