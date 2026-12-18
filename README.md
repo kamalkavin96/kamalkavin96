@@ -51,7 +51,7 @@ I'm a Software Engineer with 4+ years of experience in Java and Python developme
 ---
 
 ### Operating Systems
-<img src="https://skillicons.dev/icons?i=windows,linux, Mac" />
+<img src="https://skillicons.dev/icons?i=windows,linux,macos" />
 
 ---
 
