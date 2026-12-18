@@ -53,6 +53,10 @@ I'm a Software Engineer with 4+ years of experience in Java and Python developme
 ### Operating Systems
 <img src="https://skillicons.dev/icons?i=windows,linux,mac" />
 
+### Operating Systems
+<img src="https://skillicons.dev" />
+
+
 ---
 
 ### AI & Emerging Tech
