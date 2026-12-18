@@ -11,7 +11,7 @@ I'm a Software Engineer with 4+ years of experience in Java and Python developme
 ## 🛠️ Tech Stack
 
 ### Programming Languages
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,dotnet,rust,go" />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,rust,go" />
 
 ---
 
